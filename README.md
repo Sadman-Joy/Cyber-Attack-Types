@@ -1,6 +1,5 @@
 # Cyber Attack Types – Comprehensive List
 
-![License](https://img.shields.io/badge/license-MIT-green.svg)
 ![Contributions](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)
 ![Security](https://img.shields.io/badge/focus-cybersecurity-blue.svg)
 
@@ -170,6 +169,3 @@ A reference of **76 types of cyber attacks** with brief descriptions, grouped by
 - Resource for workshops and awareness programs.
 
 ---
-
-## License
-This repository is licensed under the [MIT License](LICENSE).
